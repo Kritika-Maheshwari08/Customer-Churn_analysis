@@ -9,7 +9,7 @@ This repository contains a comprehensive analysis of a telecom company's custome
 | `Customer Churn.csv` | Dataset (CSV) | The raw dataset containing 7,043 customer records with demographic, service, and account information, along with the target variable (`Churn`). |
 | `CustomerChurn.ipynb` | Jupyter Notebook | The main analytical workflow, including Exploratory Data Analysis (EDA), feature engineering, visualization of key insights, and statistical analysis. |
 | `Customer churn summary.pdf` | Executive Summary (PDF) | A polished, high-level document containing the key findings, conclusions, and strategic business recommendations derived from the analysis. |
-| `README.md` | Documentation | This file. |
+
 
 ## 📊 Executive Summary of Key Findings
 
@@ -37,9 +37,7 @@ To replicate the analysis in the `CustomerChurn.ipynb` notebook, you will need a
 * `numpy`
 * `matplotlib`
 * `seaborn`
-* `scikit-learn` (for any potential model building, if included)
-
 You can install the required packages using pip:
 
 ```bash
-pip install pandas numpy matplotlib seaborn scikit-learn jupyter
+pip install pandas numpy matplotlib seaborn jupyter
